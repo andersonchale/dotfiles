@@ -20,8 +20,9 @@ nvim   # wait ~3 min: Mason servers + treesitter parsers install themselves
 ## What's inside
 
 - `nvim/` → `~/.config/nvim` (LazyVim + extras: markdown, typescript, angular, java, json, tailwind; `<leader>cP` PDF-opens in Evince, `<leader>cp` markdown browser preview)
-- `ghostty/config.ghostty` → Catppuccin Macchiato, `Ctrl+Shift+Arrows` split nav
-- `install.sh` — apt/dnf deps (rg, fd, fzf, node, gcc), tree-sitter-cli via npm, upstream Neovim tarball, symlinks with backup
+- `ghostty/config.ghostty` → Catppuccin Macchiato, JetBrainsMono Nerd Font, `Ctrl+Shift+Arrows` split nav
+- `zsh/.zshrc` → oh-my-zsh (robbyrussell, git plugin), dev PATH (nvm/bun/encore/cargo/Android/nvim), git aliases. Secrets in `~/.zshrc.local` (created by installer, never committed)
+- `install.sh` — apt/dnf deps (rg, fd, fzf, node, gcc, zsh, unzip), tree-sitter-cli via npm, upstream Neovim tarball, oh-my-zsh unattended, JetBrainsMono Nerd Font, symlinks with backup
 
 ## After pulling updates on a machine
 
