@@ -20,7 +20,8 @@ export ANDROID_SDK_ROOT="$HOME/Android/Sdk"
 # PATH
 typeset -U path
 path=("$HOME/.local/bin" "$HOME/bin" "$BUN_INSTALL/bin" "$ENCORE_INSTALL/bin"
-      "$ANDROID_HOME/emulator" "$ANDROID_HOME/platform-tools" $path)
+      "$ANDROID_HOME/emulator" "$ANDROID_HOME/platform-tools"
+      "$ANDROID_HOME/cmdline-tools/latest/bin" $path)
 export PATH="$PATH:/opt/nvim-linux-x86_64/bin"
 
 # Local secrets (git-ignored everywhere). Example contents:
